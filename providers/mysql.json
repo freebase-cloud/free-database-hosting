@@ -1,0 +1,39 @@
+{
+  "engine": "mysql",
+  "label": "MySQL",
+  "family": "relational",
+  "order": 2,
+  "freebase_version": "8.0.36",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "The free managed-MySQL market thinned out badly. Most surviving options are either MySQL-compatible rather than MySQL, or free only until a trial credit runs out.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "MySQL 8.0 with InnoDB, window functions, CTEs and JSON functions. Reached over the HTTP query API and MCP rather than a raw 3306 socket.",
+      "url": "https://freebase.cloud/free-mysql-cloud-instance"
+    },
+    {
+      "provider": "PlanetScale",
+      "shape": "none",
+      "card_required": true,
+      "note": "No free plan \u2014 the Hobby/Developer tier is gone. Their docs are explicit about it; the cheapest single-node Postgres database starts at $5/month. Still the best Vitess-based MySQL you can rent.",
+      "url": "https://planetscale.com/docs/concepts/planetscale-plans"
+    },
+    {
+      "provider": "Railway",
+      "shape": "trial-credit",
+      "card_required": true,
+      "note": "You get a trial credit rather than a free tier. Deployment ergonomics are excellent; the meter is always running.",
+      "url": "https://railway.com/pricing"
+    },
+    {
+      "provider": "Self-hosted MySQL Community",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Free forever, on your hardware. `docker run mysql:8.0` is a thirty-second answer if the database only needs to exist on your laptop."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

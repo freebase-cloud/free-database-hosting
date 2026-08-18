@@ -1,0 +1,32 @@
+{
+  "engine": "timescaledb",
+  "label": "TimescaleDB",
+  "family": "time-series",
+  "order": 15,
+  "freebase_version": "2.14.2",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "TimescaleDB is a Postgres extension, which means every Postgres free tier is a near-miss: you get the SQL but not `create_hypertable`. Check the extension is actually installed before you plan around continuous aggregates.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "TimescaleDB 2.14 on PostgreSQL 16, extension pre-installed. Hypertables, `time_bucket()`, continuous aggregates and retention policies all available.",
+      "url": "https://freebase.cloud/free-timescaledb-cloud-instance"
+    },
+    {
+      "provider": "Tiger Cloud",
+      "shape": "trial-credit",
+      "card_required": true,
+      "note": "Timescale renamed itself Tiger Data in 2025; Tiger Cloud is the managed product, offered as a free trial rather than a permanent free tier. It is the only place you get their newest storage work.",
+      "url": "https://www.tigerdata.com/cloud"
+    },
+    {
+      "provider": "Self-hosted TimescaleDB",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "The Community edition is free and packaged as a Postgres extension image. Continuous aggregates and compression are included; multi-node is not."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

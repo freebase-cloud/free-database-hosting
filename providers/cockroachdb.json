@@ -1,0 +1,32 @@
+{
+  "engine": "cockroachdb",
+  "label": "CockroachDB",
+  "family": "relational",
+  "order": 4,
+  "freebase_version": "23.2.4",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "You want CockroachDB for serializable isolation and multi-region survival. Neither of those is something a free tier can really demonstrate \u2014 free CockroachDB is for learning the SQL surface and testing driver compatibility.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Postgres-compatible SQL with serializable transactions by default, which is the behaviour worth practising against.",
+      "url": "https://freebase.cloud/free-cockroachdb-cloud-instance"
+    },
+    {
+      "provider": "CockroachDB Cloud",
+      "shape": "trial-credit",
+      "card_required": true,
+      "note": "Cockroach Labs runs the real distributed product with trial credits on the Basic plan. This is where you go to see geo-partitioning actually work.",
+      "url": "https://www.cockroachlabs.com/docs/cockroachcloud/free-trial"
+    },
+    {
+      "provider": "Self-hosted single node",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "`cockroach start-single-node --insecure` is the fastest way to get the dialect on your laptop. It is not a cluster, so it proves nothing about survival."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

@@ -1,0 +1,32 @@
+{
+  "engine": "neo4j",
+  "label": "Neo4j",
+  "family": "graph",
+  "order": 12,
+  "freebase_version": "5.17.0",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "Graph free tiers are usually generous on size and strict on uptime. If your graph needs to answer a webhook at 3am, check the pause policy before the data model.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Neo4j 5.17 with the full Cypher surface, constraints and indexes, reached over HTTP and MCP rather than Bolt.",
+      "url": "https://freebase.cloud/free-neo4j-cloud-instance"
+    },
+    {
+      "provider": "Neo4j AuraDB Free",
+      "shape": "free-with-idle-pause",
+      "card_required": false,
+      "note": "Neo4j's own free instance, with Bolt and the Aura console. It pauses after a period of inactivity and can be deleted if it stays paused \u2014 export before you go on holiday.",
+      "url": "https://neo4j.com/docs/aura/managing-instances/instance-actions/"
+    },
+    {
+      "provider": "Neo4j Community Edition",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Free, single database, no clustering. The Docker image is the fastest way to run Cypher locally."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

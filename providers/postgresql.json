@@ -1,0 +1,53 @@
+{
+  "engine": "postgresql",
+  "label": "PostgreSQL",
+  "family": "relational",
+  "order": 1,
+  "freebase_version": "16.2",
+  "freebase_access": "native wire protocol (5432), HTTP API, MCP",
+  "tradeoff": "Postgres has the deepest free-tier market of any engine, which means the differences are about lifecycle, not features. Decide first whether you can tolerate an instance that pauses, expires, or bills you by surprise.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Real libpq wire protocol on 5432, so psql, Prisma, SQLAlchemy and pgx connect unchanged. Also reachable over MCP.",
+      "url": "https://freebase.cloud/free-postgresql-cloud-instance"
+    },
+    {
+      "provider": "Supabase",
+      "shape": "free-with-idle-pause",
+      "card_required": false,
+      "note": "Much more than a database: auth, storage, realtime and edge functions in one project. Free projects pause after a stretch of inactivity, which is fine for a demo and painful for a cron job.",
+      "url": "https://supabase.com/pricing"
+    },
+    {
+      "provider": "Aiven",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "A genuinely free managed Postgres plan with no card. Small, single-node, and the console is enterprise-grade.",
+      "url": "https://aiven.io/free-postgresql-database"
+    },
+    {
+      "provider": "Neon",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Branching is the standout feature \u2014 a database branch per pull request is a real workflow win. Now part of Databricks, which has made some teams cautious about the free plan's future.",
+      "url": "https://neon.com/pricing"
+    },
+    {
+      "provider": "Render",
+      "shape": "expiring",
+      "card_required": false,
+      "note": "Free Postgres instances expire after 30 days (reduced from 90). Excellent for a demo you will tear down; unusable for anything you forget about.",
+      "url": "https://render.com/changelog/free-postgresql-instances-now-expire-after-30-days-previously-90"
+    },
+    {
+      "provider": "Heroku Postgres",
+      "shape": "none",
+      "card_required": true,
+      "note": "The free tier was removed in November 2022. Listed because people still search for it \u2014 there is nothing to sign up for."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

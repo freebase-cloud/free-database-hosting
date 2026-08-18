@@ -1,0 +1,32 @@
+{
+  "engine": "clickhouse",
+  "label": "ClickHouse",
+  "family": "analytical",
+  "order": 10,
+  "freebase_version": "24.1.5",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "ClickHouse is the rare engine where the self-hosted path is genuinely easy \u2014 a single static binary that will happily scan a billion rows on a laptop. Free hosting matters mainly when the data has to be shared.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "MergeTree tables, vectorised execution, materialised views and the array/map function library, over HTTP and MCP.",
+      "url": "https://freebase.cloud/free-clickhouse-cloud-instance"
+    },
+    {
+      "provider": "ClickHouse Cloud",
+      "shape": "trial-credit",
+      "card_required": true,
+      "note": "Trial credits rather than a standing free tier. It is the real thing, with separated storage and compute you cannot replicate for free.",
+      "url": "https://clickhouse.com/pricing"
+    },
+    {
+      "provider": "Self-hosted ClickHouse",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "`curl https://clickhouse.com/ | sh` and you have a working OLAP database in a minute. Hard to beat for local analysis."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

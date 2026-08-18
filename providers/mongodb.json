@@ -1,0 +1,32 @@
+{
+  "engine": "mongodb",
+  "label": "MongoDB",
+  "family": "document",
+  "order": 6,
+  "freebase_version": "7.0.4",
+  "freebase_access": "native wire protocol (27017), HTTP API, MCP",
+  "tradeoff": "Atlas M0 is the benchmark everyone measures against, and it is still there. The question is whether you want your prototype tied to Atlas-specific features you cannot run anywhere else.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "OP_MSG on 27017, so mongosh, Mongoose and the official drivers connect with an ordinary URI. Aggregation pipeline and multi-document transactions included.",
+      "url": "https://freebase.cloud/free-mongodb-cloud-instance"
+    },
+    {
+      "provider": "MongoDB Atlas M0",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "The reference free document database. Shared cluster, no card, and it has outlived most of its competitors' free tiers. Atlas Search and Triggers are genuinely good and genuinely lock-in.",
+      "url": "https://www.mongodb.com/pricing"
+    },
+    {
+      "provider": "Self-hosted MongoDB Community",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "SSPL-licensed, fine for internal use. Replica-set setup is more work than a single container if you want transactions."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

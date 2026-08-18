@@ -1,0 +1,33 @@
+{
+  "engine": "influxdb",
+  "label": "InfluxDB",
+  "family": "time-series",
+  "order": 13,
+  "freebase_version": "2.7.4",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "InfluxDB's version story matters more than its pricing. The 2.x line speaks Flux; InfluxDB 3 does not officially support Flux at all and expects SQL or InfluxQL. Pick the version before you pick the host.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "InfluxDB 2.7 \u2014 line protocol ingestion, buckets with retention, and both Flux and InfluxQL. The version where Flux is a first-class citizen.",
+      "url": "https://freebase.cloud/free-influxdb-cloud-instance"
+    },
+    {
+      "provider": "InfluxDB Cloud Serverless",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "InfluxData's own usage-limited free plan, running the v3 engine. SQL and InfluxQL; no Flux.",
+      "url": "https://www.influxdata.com/influxdb-pricing/"
+    },
+    {
+      "provider": "InfluxDB 3 Core",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Free and open source, single node, no clustering and no long-range compaction. A good local target if you are writing SQL rather than Flux.",
+      "url": "https://docs.influxdata.com/influxdb3/which-influxdb-3/"
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

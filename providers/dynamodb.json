@@ -1,0 +1,33 @@
+{
+  "engine": "dynamodb",
+  "label": "DynamoDB",
+  "family": "document",
+  "order": 7,
+  "freebase_version": "2024.1 API",
+  "freebase_access": "DynamoDB-compatible HTTP endpoint, MCP",
+  "tradeoff": "DynamoDB's difficulty is single-table design, not provisioning. What you need from a free tier is somewhere to iterate on key schemas without an AWS bill attached.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "A DynamoDB-compatible endpoint you can point the AWS CLI and SDKs at with `--endpoint-url`. Partition/sort keys, GSIs and conditional expressions work.",
+      "url": "https://freebase.cloud/free-dynamodb-cloud-instance"
+    },
+    {
+      "provider": "AWS DynamoDB",
+      "shape": "free-forever",
+      "card_required": true,
+      "note": "AWS publishes an always-free allowance, but the account needs a card and the blast radius of a misconfigured GSI is a real invoice.",
+      "url": "https://aws.amazon.com/dynamodb/pricing/"
+    },
+    {
+      "provider": "DynamoDB Local",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Amazon's own local JAR/container. Perfect for tests, invisible to teammates and CI runners on other machines.",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html"
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

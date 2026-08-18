@@ -1,0 +1,40 @@
+{
+  "engine": "redis",
+  "label": "Redis",
+  "family": "key-value",
+  "order": 8,
+  "freebase_version": "7.2.3",
+  "freebase_access": "native wire protocol (6379), HTTP API, MCP",
+  "tradeoff": "Free Redis is crowded and mostly good. Pick on connection model: a persistent TCP connection suits a long-lived server, an HTTP/REST interface suits serverless functions that cannot hold one.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "RESP2 on 6379 \u2014 redis-cli, ioredis, redis-py and Lettuce all connect directly. Sorted sets, streams, pub/sub, Lua and TTLs behave as documented.",
+      "url": "https://freebase.cloud/free-redis-cloud-instance"
+    },
+    {
+      "provider": "Upstash",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "The default answer for serverless Redis, and deservedly so: per-request pricing and an HTTP API that works from edge runtimes where TCP does not.",
+      "url": "https://upstash.com/pricing"
+    },
+    {
+      "provider": "Redis Cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "From Redis itself. Small free database, and the only place you get the newest modules first.",
+      "url": "https://redis.io/pricing/"
+    },
+    {
+      "provider": "Aiven for Valkey",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Free managed Valkey with no card. Valkey is the BSD-licensed Redis fork \u2014 compatible for ordinary use, not identical.",
+      "url": "https://aiven.io/free-redis-database"
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

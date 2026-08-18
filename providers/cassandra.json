@@ -1,0 +1,32 @@
+{
+  "engine": "cassandra",
+  "label": "Apache Cassandra",
+  "family": "wide-column",
+  "order": 9,
+  "freebase_version": "4.1.4",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "Cassandra punishes you for designing tables before you know your queries. A free instance is worth having purely to feel that lesson in CQL rather than in a design review.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "CQL 3.4 with wide-column tables, TTLs and batch statements. One node, so tunable consistency is a syntax exercise rather than a real quorum.",
+      "url": "https://freebase.cloud/free-cassandra-cloud-instance"
+    },
+    {
+      "provider": "DataStax Astra DB",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Serverless Cassandra with a free allowance and a good developer experience. DataStax is now part of IBM, which changes the roadmap conversation more than the free tier.",
+      "url": "https://www.datastax.com/products/datastax-astra"
+    },
+    {
+      "provider": "Self-hosted Cassandra",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Three containers if you want a realistic replication factor. Memory-hungry on a laptop; use it when you specifically need to test consistency levels."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

@@ -1,0 +1,25 @@
+{
+  "engine": "mariadb",
+  "label": "MariaDB",
+  "family": "relational",
+  "order": 3,
+  "freebase_version": "11.3.2",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "Almost nobody sells a free managed MariaDB specifically. If you need MariaDB-only features \u2014 sequences, system-versioned tables, dynamic columns \u2014 check that the provider is not quietly giving you MySQL.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Actual MariaDB 11.3, so `SYSTEM VERSIONING`, sequences and dynamic columns behave as documented rather than erroring.",
+      "url": "https://freebase.cloud/free-mariadb-cloud-instance"
+    },
+    {
+      "provider": "Self-hosted MariaDB",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "The reference answer. MariaDB packages cleanly and the container image is small."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

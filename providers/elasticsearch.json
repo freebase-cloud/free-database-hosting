@@ -1,0 +1,39 @@
+{
+  "engine": "elasticsearch",
+  "label": "Elasticsearch",
+  "family": "analytical",
+  "order": 11,
+  "freebase_version": "8.12.0",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "Elastic's licence change split this market. Decide up front whether you need Elasticsearch specifically or whether OpenSearch \u2014 the Apache-2.0 fork \u2014 is acceptable, because the free options differ by which side you land on.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Elasticsearch 8.12 with the REST API, mappings, analysers, aggregations and vector search. Official clients work against the HTTP endpoint.",
+      "url": "https://freebase.cloud/free-elasticsearch-cloud-instance"
+    },
+    {
+      "provider": "Elastic Cloud",
+      "shape": "trial-credit",
+      "card_required": false,
+      "note": "A 14-day trial, then paid. No standing free tier \u2014 but it is the only place you get Elastic's full commercial feature set.",
+      "url": "https://www.elastic.co/cloud/cloud-trial-overview"
+    },
+    {
+      "provider": "Aiven for OpenSearch",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "Free managed OpenSearch, no card. The APIs overlap heavily with Elasticsearch 7.x; newer Elasticsearch-only features do not exist here.",
+      "url": "https://aiven.io/free-tier"
+    },
+    {
+      "provider": "Self-hosted OpenSearch",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Apache 2.0 and container-friendly. Budget real memory \u2014 the JVM heap is not optional."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

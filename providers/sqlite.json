@@ -1,0 +1,39 @@
+{
+  "engine": "sqlite",
+  "label": "SQLite",
+  "family": "relational",
+  "order": 5,
+  "freebase_version": "3.45.1",
+  "freebase_access": "HTTP API, MCP",
+  "tradeoff": "The honest default for SQLite is that it is a file, and a file does not need hosting. Hosted SQLite earns its place only when more than one machine has to read or write the same database.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "SQLite 3.45 behind an HTTP query API and MCP, including FTS5 and window functions. There is no file handle and no raw socket \u2014 that is the trade you are making.",
+      "url": "https://freebase.cloud/free-sqlite-cloud-instance"
+    },
+    {
+      "provider": "Turso",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "The most developed hosted-SQLite story: libSQL, embedded replicas, and a from-scratch Rust rewrite of the engine. Free plans are metered on row reads, which surprises people whose queries do full scans.",
+      "url": "https://turso.tech/pricing"
+    },
+    {
+      "provider": "Cloudflare D1",
+      "shape": "free-forever",
+      "card_required": true,
+      "note": "SQLite-backed and free at small volumes, but it lives inside the Workers platform. Great if you are already there; awkward if you are not.",
+      "url": "https://developers.cloudflare.com/d1/platform/pricing/"
+    },
+    {
+      "provider": "Just ship the file",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "Commit it, bake it into the image, or put it on a volume. For single-writer workloads this beats every hosted option on latency and cost."
+    }
+  ],
+  "last_verified": "2026-08-18"
+}

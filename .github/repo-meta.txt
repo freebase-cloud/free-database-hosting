@@ -1,0 +1,21 @@
+# GitHub repo metadata for freebase-cloud/free-database-hosting
+
+DESCRIPTION (About field / Google title tag):
+Free database hosting 2026 — every free-tier database option across 15 engines, kept up to date
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (12):
+free-database
+database
+hosting
+dbaas
+cloud-database
+free-tier
+postgres
+mysql
+mongodb
+redis
+comparison
+developer-tools

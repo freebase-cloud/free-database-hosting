@@ -1,0 +1,33 @@
+{
+  "engine": "prometheus",
+  "label": "Prometheus",
+  "family": "time-series",
+  "order": 14,
+  "freebase_version": "2.50.1",
+  "freebase_access": "Prometheus HTTP API (remote_write, query), MCP",
+  "tradeoff": "Prometheus itself is free software, so \"free hosting\" here really means \"somewhere to keep metrics longer than a local Prometheus will\". Judge the options on retention and on how painful remote_write is to configure.",
+  "options": [
+    {
+      "provider": "freebase.cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "A remote_write target plus the standard query API, so PromQL, Grafana and recording rules work. Prometheus 2.50 line.",
+      "url": "https://freebase.cloud/free-prometheus-cloud-instance"
+    },
+    {
+      "provider": "Grafana Cloud",
+      "shape": "free-forever",
+      "card_required": false,
+      "note": "A standing free tier with a metrics-series allowance, plus logs and traces. If you want dashboards and storage from one vendor, start here.",
+      "url": "https://grafana.com/pricing/"
+    },
+    {
+      "provider": "Self-hosted Prometheus",
+      "shape": "self-host",
+      "card_required": false,
+      "note": "The normal answer. Prometheus 3.0 shipped in November 2024 with UTF-8 metric names and native OTLP ingestion; a local binary costs nothing but disk.",
+      "url": "https://prometheus.io/blog/2024/11/14/prometheus-3-0/"
+    }
+  ],
+  "last_verified": "2026-08-18"
+}
